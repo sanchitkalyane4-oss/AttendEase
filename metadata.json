@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase",
+  "description": "Smart Student Attendance Management System for REVA University B.Tech CSE (AI & ML) students with subject CRUD, attendance tracking, 75% recovery calculator, reports, and calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
